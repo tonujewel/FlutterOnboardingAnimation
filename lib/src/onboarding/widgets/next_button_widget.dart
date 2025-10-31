@@ -4,10 +4,9 @@ import 'package:flutter_svg/flutter_svg.dart';
 import '../../core/color_manager.dart';
 
 class NextButtonWidget extends StatelessWidget {
-  const NextButtonWidget({super.key, required this.onTap, required this.isLasStep});
+  const NextButtonWidget({super.key, required this.onTap});
 
   final Function() onTap;
-  final bool isLasStep;
 
   @override
   Widget build(BuildContext context) {
@@ -18,7 +17,7 @@ class NextButtonWidget extends StatelessWidget {
       fillColor: Colors.white,
       onPressed: onTap,
       child: SvgPicture.asset(
-        isLasStep ? "assets/svgs/check.svg" : "assets/svgs/angle-right.svg",
+        "assets/svgs/angle-right.svg",
         colorFilter: ColorFilter.mode(ColorManager.primaryColor, BlendMode.srcIn),
       ),
     );

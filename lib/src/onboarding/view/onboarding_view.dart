@@ -78,7 +78,6 @@ class _OnboardingViewState extends State<OnboardingView> with TickerProviderStat
               AnimatedBuilder(
                 animation: _pageIndicatorAnimation,
                 child: NextButtonWidget(
-                  isLasStep: _currentPage == OnboardingData.listData.length,
                   onTap: () {
                     buttonOnTap();
                   },
