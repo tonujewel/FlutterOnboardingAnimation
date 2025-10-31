@@ -12,7 +12,8 @@ Perfect for learning Flutter animations or integrating a stylish onboarding scre
 
 | Onboarding Preview |  
 |--------------------|
-![4p9p40](https://github.com/user-attachments/assets/af96d5d5-ad84-4f0d-b9b6-21bf20e96f13)
+<video src="https://github.com/user-attachments/assets/5c509936-1768-412e-8887-804c639ec8d7" controls width="400"></video>
+
 
 
 ## 🧩 Features
