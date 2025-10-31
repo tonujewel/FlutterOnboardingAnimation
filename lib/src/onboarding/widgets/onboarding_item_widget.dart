@@ -5,7 +5,6 @@ import '../model/onboard_model.dart';
 class OnboardingItemWidget extends StatefulWidget {
   const OnboardingItemWidget({super.key, required this.data});
 
-
   final OnBoardModel data;
 
   @override
@@ -82,13 +81,24 @@ class _OnboardingItemWidgetState extends State<OnboardingItemWidget> with Single
     return Column(
       mainAxisAlignment: MainAxisAlignment.center,
       children: [
+
         FadeTransition(
           opacity: _fadeImage,
           child: SlideTransition(
             position: _slideImage,
-            child: SvgPicture.asset(data.svgPath, height: size.height * .5),
+            child: SvgPicture.asset(data.imgPath, height: size.height * .5),
           ),
         ),
+
+        // TODO:: If you want to use image instead of svg
+        
+        // FadeTransition(
+        //   opacity: _fadeImage,
+        //   child: SlideTransition(
+        //     position: _slideImage,
+        //     child: Image.asset(data.imgPath, height: size.height * .5),
+        //   ),
+        // ),
 
         const SizedBox(height: 16),
 
